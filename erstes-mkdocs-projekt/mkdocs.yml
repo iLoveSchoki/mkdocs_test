@@ -1,0 +1,10 @@
+site_name: Testing mk Docs
+theme:
+  name: material
+  palette:
+    primary: 'blue'   # Dunkelblau
+    accent: 'orange'    # OrangeRed
+nav:
+  - Startseite: index.md
+  - Klassen: 
+      - Klassen: klassen.md
